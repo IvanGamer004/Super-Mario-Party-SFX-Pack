@@ -2,7 +2,7 @@
   "name": "Super Mario Party SFX Pack",
   "author": "IvanGamer004",
   "version": "v1.0",
-  "manifest_version": 1,
+  "manifest_version": 2,
   "music": false,
   "ignore": [
     "bumper_end.wav",
